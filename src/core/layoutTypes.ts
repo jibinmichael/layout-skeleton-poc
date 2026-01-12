@@ -1,0 +1,32 @@
+/**
+ * PURPOSE:
+ * Define layout type constants.
+ *
+ * RESPONSIBILITY:
+ * - Provide layout type identifiers
+ *
+ * WHAT THIS IS NOT:
+ * - NOT layout implementations
+ * - NOT styling
+ */
+
+export const LAYOUT_ONE_COLUMN = 'LAYOUT_ONE_COLUMN';
+export const LAYOUT_TWO_COLUMN = 'LAYOUT_TWO_COLUMN';
+export const LAYOUT_TWO_COLUMN_ASIDE_LEFT = 'LAYOUT_TWO_COLUMN_ASIDE_LEFT';
+export const LAYOUT_TWO_COLUMN_ASIDE_RIGHT = 'LAYOUT_TWO_COLUMN_ASIDE_RIGHT';
+export const LAYOUT_THREE_COLUMN = 'LAYOUT_THREE_COLUMN';
+export const LAYOUT_ONE_COLUMN_CANVAS = 'LAYOUT_ONE_COLUMN_CANVAS';
+export const LAYOUT_TWO_COLUMN_CANVAS = 'LAYOUT_TWO_COLUMN_CANVAS';
+export const LAYOUT_NO_NAV_AUTH = 'LAYOUT_NO_NAV_AUTH';
+export const LAYOUT_WORKSPACE_INBOX = 'LAYOUT_WORKSPACE_INBOX';
+
+export type LayoutType =
+  | typeof LAYOUT_ONE_COLUMN
+  | typeof LAYOUT_TWO_COLUMN
+  | typeof LAYOUT_TWO_COLUMN_ASIDE_LEFT
+  | typeof LAYOUT_TWO_COLUMN_ASIDE_RIGHT
+  | typeof LAYOUT_THREE_COLUMN
+  | typeof LAYOUT_ONE_COLUMN_CANVAS
+  | typeof LAYOUT_TWO_COLUMN_CANVAS
+  | typeof LAYOUT_NO_NAV_AUTH
+  | typeof LAYOUT_WORKSPACE_INBOX;

@@ -1,0 +1,31 @@
+/**
+ * PURPOSE:
+ * Minimal skeleton styling - red dotted borders only.
+ *
+ * RESPONSIBILITY:
+ * - Define border style for skeleton boxes
+ * - Remove default body padding/margin
+ *
+ * WHAT THIS IS NOT:
+ * - NOT a design system
+ * - NOT production styles
+ * - NOT responsive (desktop + tablet landscape only)
+ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  font-family: monospace;
+}
+
+.skeleton {
+  border: 2px dotted red;
+  box-sizing: border-box;
+}
